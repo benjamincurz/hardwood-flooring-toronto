@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LV Flooring - Premium hardwood, herringbone, and laminate flooring in Toronto">
+    <title>LV Flooring | Hardwood & Specialty Flooring in Toronto</title>
+    <style>
+        :root {
+            --primary: #161616;  /* Dark gray */
+            --secondary: #957d4d; /* Orange */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--secondary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(22,22,22,0.8), rgba(22,22,22,0.8)), url('https://lvflooring.ca/wp-content/uploads/2022/12/floor-finishing.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #da581e;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(242,98,34,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--primary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">LV <span>Flooring</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Premium Flooring Solutions in Toronto</h2>
+            <p>Transform your space with our wide selection of hardwood and specialty flooring options</p>
+            <a href="tel:+14168585858" class="btn">Get a Free Estimate</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Enhance Your Home with Premium Hardwood Flooring Toronto</h1>
+
+<p>
+If you are looking to elevate the aesthetic and functionality of your home, investing in <a href="https://lvflooring.ca/" title="hardwood flooring toronto">hardwood flooring Toronto</a> is an excellent choice. LV Flooring offers a wide range of high-quality hardwood flooring options designed to suit various styles, tastes, and budgets. Hardwood flooring not only adds warmth, elegance, and timeless beauty to your living space but also increases the value of your property. Choosing the right provider ensures expert installation, durable materials, and long-lasting results that enhance the overall appeal of your home.
+</p>
+        <img src="https://lvflooring.ca/wp-content/uploads/2018/12/expert-team-installing-floor-1280x640.webp" alt="Flooring installation" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+            </div>
+<h2>Why Hardwood Flooring is a Smart Investment</h2>
+<p>
+Hardwood flooring is a popular choice for homeowners due to its durability, timeless aesthetic, and versatility. Unlike carpets or laminate flooring, hardwood floors can last for decades with proper care and maintenance. They are resistant to wear and tear, easy to clean, and can be refinished multiple times to restore their original beauty. Hardwood flooring also improves indoor air quality by reducing the accumulation of dust, allergens, and pet dander, making it an ideal choice for families and individuals seeking both style and functionality.
+</p>
+
+<h2>Varieties of Hardwood Flooring</h2>
+<p>
+At LV Flooring, homeowners can choose from a wide variety of hardwood options to match their interior design preferences. Some popular types include:
+</p>
+
+<ul>
+  <li><strong>Oak Flooring:</strong> Known for its durability and classic grain patterns, oak is a versatile choice that suits traditional and modern interiors.</li>
+  <li><strong>Maple Flooring:</strong> Maple offers a smooth texture and lighter tones, providing a contemporary and sleek appearance.</li>
+  <li><strong>Cherry Flooring:</strong> Cherry wood adds richness and warmth with its deep reddish tones, perfect for elegant spaces.</li>
+  <li><strong>Hickory Flooring:</strong> Hickory is exceptionally strong and features dramatic grain patterns, ideal for high-traffic areas.</li>
+  <li><strong>Exotic Hardwood:</strong> Species like Brazilian walnut or teak provide unique colors and textures for homeowners seeking a distinctive look.</li>
+</ul>
+
+<p>
+Each type of hardwood offers its own set of benefits, including color variations, durability, and finishing options. LV Flooring assists clients in selecting the perfect material to complement their home’s décor and lifestyle.
+</p>
+
+<h2>Benefits of Professional Hardwood Flooring Installation</h2>
+<p>
+Professional installation is crucial to ensure that your hardwood floors perform optimally and maintain their beauty over time. LV Flooring provides expert installation services, ensuring precise measurements, proper subfloor preparation, and correct finishing techniques. Professional installation prevents common issues such as warping, gaps, or uneven surfaces, guaranteeing that your floors remain durable and aesthetically pleasing for years to come.
+</p>
+
+<h2>Maintenance and Care for Hardwood Floors</h2>
+<p>
+Maintaining hardwood flooring is relatively simple, but proper care ensures its longevity. Regular sweeping, vacuuming, and occasional mopping help remove dust and debris that can scratch the surface. Using protective pads under furniture and area rugs in high-traffic areas prevents wear and damage. LV Flooring also provides guidance on refinishing and polishing to keep hardwood floors looking like new, preserving their natural beauty and durability.
+</p>
+
+<h2>Eco-Friendly and Sustainable Flooring Options</h2>
+<p>
+Many homeowners today seek eco-friendly flooring solutions. LV Flooring offers sustainable hardwood options sourced from responsibly managed forests. These environmentally conscious choices provide the same beauty and durability as traditional hardwood while supporting sustainable forestry practices. Choosing eco-friendly flooring contributes to a healthier home environment and reduces your ecological footprint.
+</p>
+
+<h2>Hardwood Flooring for Every Room</h2>
+<p>
+Hardwood flooring is suitable for various rooms throughout the home. Living rooms, dining areas, and bedrooms benefit from the warmth and elegance of hardwood, while kitchens and hallways can utilize durable finishes that withstand frequent foot traffic. LV Flooring provides customized solutions, including engineered hardwood for areas with moisture concerns, ensuring that every room in your home looks stylish and performs well.
+</p>
+
+<h2>Enhancing Home Value with Hardwood Flooring</h2>
+<p>
+Installing hardwood floors is an investment that adds long-term value to your property. Homes with well-maintained hardwood flooring are more attractive to potential buyers, increasing resale value and market appeal. LV Flooring helps homeowners select high-quality materials and finishes that not only enhance the aesthetic appeal but also provide a strong return on investment.
+</p>
+
+<h2>Conclusion</h2>
+<p>
+Choosing hardwood flooring Toronto is an excellent way to enhance the beauty, comfort, and value of your home. LV Flooring combines high-quality materials, professional installation, and expert guidance to ensure that every hardwood floor project delivers lasting results. With the right hardwood flooring, homeowners can enjoy a timeless, elegant, and durable flooring solution that elevates their living space and provides a lifetime of enjoyment.
+</p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Flooring Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-tree"></i>
+                <h3>Hardwood Flooring Toronto</h3>
+                <p>Premium hardwood flooring installations and refinishing services.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-th-large"></i>
+                <h3>Herringbone Flooring</h3>
+                <p>Classic herringbone patterns for elegant, timeless flooring.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-border-style"></i>
+                <h3>Laminate Flooring</h3>
+                <p>Durable and affordable laminate flooring options.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-stairs"></i>
+                <h3>Stair Refinishing</h3>
+                <p>Professional stair restoration and refinishing services.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-vector-square"></i>
+                <h3>Chevron Flooring</h3>
+                <p>Modern chevron patterned flooring installations.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>Flooring Consultation</h3>
+                <p>Expert advice to choose the perfect flooring for your space.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">Visit our North York showroom or contact us for a free flooring consultation.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> +1 (416) 858-5858</p>
+                <p><strong>Email:</strong> info@lvflooring.ca</p>
+                <p><strong>Address:</strong> 5050 Dufferin St #102, North York, ON M3H 5T5, Canada</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+14168585858" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2880.51827652995!2d-79.4713706!3d43.7828576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2e7576955555%3A0x3d571adbdf18c3ac!2s5050%20Dufferin%20St%20%23102%2C%20North%20York%2C%20ON%20M3H%205T5%2C%20Canada!5e0!3m2!1sen!2s!4v1735375501507!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About LV Flooring</h3>
+                    <p>Toronto's premier flooring showroom offering premium hardwood and specialty flooring solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <p>Hardwood Flooring</p>
+                    <p>Herringbone Patterns</p>
+                    <p>Laminate Flooring</p>
+                    <p>Stair Refinishing</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>+1 (416) 858-5858</p>
+                    <p>info@lvflooring.ca</p>
+                    <p>5050 Dufferin St #102</p>
+                    <p>North York, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 LV Flooring. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
